@@ -1,0 +1,191 @@
+[
+  {
+    "id": "seed-metric-sprint-100m",
+    "category": "speed",
+    "fieldName": "sprintTime100m",
+    "displayName": "100m Sprint",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 10.5, "max": 14.0 }
+  },
+  {
+    "id": "seed-metric-sprint-200m",
+    "category": "speed",
+    "fieldName": "sprintTime200m",
+    "displayName": "200m Sprint",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 22.0, "max": 30.0 }
+  },
+  {
+    "id": "seed-metric-reaction-time",
+    "category": "speed",
+    "fieldName": "reactionTimeMs",
+    "displayName": "Reaction Time",
+    "unit": "ms",
+    "higherIsBetter": false,
+    "normalRange": { "min": 150, "max": 250 }
+  },
+  {
+    "id": "seed-metric-flying-30m",
+    "category": "speed",
+    "fieldName": "flyingStart30m",
+    "displayName": "30m Flying Start",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 3.2, "max": 4.5 }
+  },
+  {
+    "id": "seed-metric-vo2max",
+    "category": "endurance",
+    "fieldName": "vo2Max",
+    "displayName": "VO2 Max",
+    "unit": "mL/kg/min",
+    "higherIsBetter": true,
+    "normalRange": { "min": 35, "max": 60 }
+  },
+  {
+    "id": "seed-metric-beep-test",
+    "category": "endurance",
+    "fieldName": "beepTestLevel",
+    "displayName": "Beep Test Level",
+    "unit": "level",
+    "higherIsBetter": true,
+    "normalRange": { "min": 6, "max": 14 }
+  },
+  {
+    "id": "seed-metric-cooper-test",
+    "category": "endurance",
+    "fieldName": "cooperTest12min",
+    "displayName": "Cooper Test (12 min)",
+    "unit": "meters",
+    "higherIsBetter": true,
+    "normalRange": { "min": 2000, "max": 3200 }
+  },
+  {
+    "id": "seed-metric-resting-hr",
+    "category": "endurance",
+    "fieldName": "restingHeartRate",
+    "displayName": "Resting Heart Rate",
+    "unit": "bpm",
+    "higherIsBetter": false,
+    "normalRange": { "min": 40, "max": 75 }
+  },
+  {
+    "id": "seed-metric-bench-press",
+    "category": "strength",
+    "fieldName": "benchPress1RM",
+    "displayName": "Bench Press 1RM",
+    "unit": "kg",
+    "higherIsBetter": true,
+    "normalRange": { "min": 30, "max": 120 }
+  },
+  {
+    "id": "seed-metric-squat",
+    "category": "strength",
+    "fieldName": "squatMax",
+    "displayName": "Squat Max",
+    "unit": "kg",
+    "higherIsBetter": true,
+    "normalRange": { "min": 40, "max": 180 }
+  },
+  {
+    "id": "seed-metric-deadlift",
+    "category": "strength",
+    "fieldName": "deadliftMax",
+    "displayName": "Deadlift Max",
+    "unit": "kg",
+    "higherIsBetter": true,
+    "normalRange": { "min": 50, "max": 200 }
+  },
+  {
+    "id": "seed-metric-grip-strength",
+    "category": "strength",
+    "fieldName": "gripStrengthKg",
+    "displayName": "Grip Strength",
+    "unit": "kg",
+    "higherIsBetter": true,
+    "normalRange": { "min": 25, "max": 60 }
+  },
+  {
+    "id": "seed-metric-t-test",
+    "category": "agility",
+    "fieldName": "tTestSeconds",
+    "displayName": "T-Test",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 9.0, "max": 12.5 }
+  },
+  {
+    "id": "seed-metric-illinois",
+    "category": "agility",
+    "fieldName": "illinoisTestSeconds",
+    "displayName": "Illinois Agility Test",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 15.0, "max": 19.5 }
+  },
+  {
+    "id": "seed-metric-pro-agility",
+    "category": "agility",
+    "fieldName": "proAgility5105",
+    "displayName": "Pro Agility (5-10-5)",
+    "unit": "seconds",
+    "higherIsBetter": false,
+    "normalRange": { "min": 4.2, "max": 5.5 }
+  },
+  {
+    "id": "seed-metric-sit-reach",
+    "category": "flexibility",
+    "fieldName": "sitAndReachCm",
+    "displayName": "Sit and Reach",
+    "unit": "cm",
+    "higherIsBetter": true,
+    "normalRange": { "min": 20, "max": 45 }
+  },
+  {
+    "id": "seed-metric-shoulder-flex",
+    "category": "flexibility",
+    "fieldName": "shoulderFlexDeg",
+    "displayName": "Shoulder Flexion",
+    "unit": "degrees",
+    "higherIsBetter": true,
+    "normalRange": { "min": 150, "max": 180 }
+  },
+  {
+    "id": "seed-metric-hip-flex",
+    "category": "flexibility",
+    "fieldName": "hipFlexDeg",
+    "displayName": "Hip Flexion",
+    "unit": "degrees",
+    "higherIsBetter": true,
+    "normalRange": { "min": 100, "max": 140 }
+  },
+  {
+    "id": "seed-metric-body-fat",
+    "category": "bodyComposition",
+    "fieldName": "bodyFatPercent",
+    "displayName": "Body Fat",
+    "unit": "%",
+    "higherIsBetter": false,
+    "normalRange": { "min": 8, "max": 25 }
+  },
+  {
+    "id": "seed-metric-muscle-mass",
+    "category": "bodyComposition",
+    "fieldName": "muscleMassKg",
+    "displayName": "Muscle Mass",
+    "unit": "kg",
+    "higherIsBetter": true,
+    "normalRange": { "min": 20, "max": 45 }
+  },
+  {
+    "id": "seed-metric-bmi",
+    "category": "bodyComposition",
+    "fieldName": "bmi",
+    "displayName": "BMI",
+    "unit": "kg/m2",
+    "higherIsBetter": false,
+    "normalRange": { "min": 18.5, "max": 25.0 }
+  }
+]

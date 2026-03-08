@@ -1,0 +1,331 @@
+[
+  {
+    "id": "seed-session-001-jan",
+    "sessionId": "seed-session-001-jan",
+    "athleteId": "seed-athlete-001",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-01-10T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Baseline assessment - Priya showing good fundamentals",
+    "metrics": {
+      "speed": { "sprint100m": 13.2, "flyingStart30m": 3.95 },
+      "endurance": { "vo2Max": 42.0, "beepTestLevel": 8.5, "cooperTest": 2400 },
+      "strength": { "benchPress1RM": 45, "squat1RM": 70, "deadlift1RM": 80, "gripStrength": 32 },
+      "agility": { "tTest": 11.2, "illinoisTest": 17.8, "proAgility": 5.1 },
+      "flexibility": { "sitAndReach": 34, "shoulderFlexion": 165, "hipFlexion": 120 },
+      "bodyComposition": { "bodyFatPercentage": 18.5, "muscleMass": 24.0, "bmi": 20.6 }
+    }
+  },
+  {
+    "id": "seed-session-001-feb",
+    "sessionId": "seed-session-001-feb",
+    "athleteId": "seed-athlete-001",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-02-10T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Mid-cycle - Priya improving steadily across all areas",
+    "metrics": {
+      "speed": { "sprint100m": 12.85, "flyingStart30m": 3.82 },
+      "endurance": { "vo2Max": 43.5, "beepTestLevel": 9.0, "cooperTest": 2480 },
+      "strength": { "benchPress1RM": 48, "squat1RM": 74, "deadlift1RM": 85, "gripStrength": 34 },
+      "agility": { "tTest": 10.8, "illinoisTest": 17.2, "proAgility": 4.95 },
+      "flexibility": { "sitAndReach": 35.5, "shoulderFlexion": 168, "hipFlexion": 123 },
+      "bodyComposition": { "bodyFatPercentage": 17.8, "muscleMass": 24.5, "bmi": 20.4 }
+    }
+  },
+  {
+    "id": "seed-session-001-mar",
+    "sessionId": "seed-session-001-mar",
+    "athleteId": "seed-athlete-001",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-03-07T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Strong gains - 10% improvement trajectory confirmed",
+    "metrics": {
+      "speed": { "sprint100m": 12.5, "flyingStart30m": 3.68 },
+      "endurance": { "vo2Max": 45.0, "beepTestLevel": 9.5, "cooperTest": 2560 },
+      "strength": { "benchPress1RM": 50, "squat1RM": 78, "deadlift1RM": 90, "gripStrength": 36 },
+      "agility": { "tTest": 10.4, "illinoisTest": 16.5, "proAgility": 4.78 },
+      "flexibility": { "sitAndReach": 37, "shoulderFlexion": 172, "hipFlexion": 126 },
+      "bodyComposition": { "bodyFatPercentage": 17.0, "muscleMass": 25.2, "bmi": 20.2 }
+    }
+  },
+
+  {
+    "id": "seed-session-002-jan",
+    "sessionId": "seed-session-002-jan",
+    "athleteId": "seed-athlete-002",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-01-12T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Baseline assessment - Vikram has strong power metrics",
+    "metrics": {
+      "speed": { "sprint100m": 11.8, "flyingStart30m": 3.55 },
+      "endurance": { "vo2Max": 48.0, "beepTestLevel": 10.0, "cooperTest": 2650 },
+      "strength": { "benchPress1RM": 75, "squat1RM": 110, "deadlift1RM": 130, "gripStrength": 48 },
+      "agility": { "tTest": 9.8, "illinoisTest": 16.2, "proAgility": 4.65 },
+      "flexibility": { "sitAndReach": 28, "shoulderFlexion": 158, "hipFlexion": 112 },
+      "bodyComposition": { "bodyFatPercentage": 14.0, "muscleMass": 34.5, "bmi": 22.7 }
+    }
+  },
+  {
+    "id": "seed-session-002-feb",
+    "sessionId": "seed-session-002-feb",
+    "athleteId": "seed-athlete-002",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-02-12T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Mid-cycle - Vikram progressing well, power up noticeably",
+    "metrics": {
+      "speed": { "sprint100m": 11.5, "flyingStart30m": 3.45 },
+      "endurance": { "vo2Max": 49.5, "beepTestLevel": 10.5, "cooperTest": 2720 },
+      "strength": { "benchPress1RM": 78, "squat1RM": 115, "deadlift1RM": 136, "gripStrength": 50 },
+      "agility": { "tTest": 9.55, "illinoisTest": 15.8, "proAgility": 4.52 },
+      "flexibility": { "sitAndReach": 29.5, "shoulderFlexion": 160, "hipFlexion": 115 },
+      "bodyComposition": { "bodyFatPercentage": 13.3, "muscleMass": 35.2, "bmi": 22.5 }
+    }
+  },
+  {
+    "id": "seed-session-002-mar",
+    "sessionId": "seed-session-002-mar",
+    "athleteId": "seed-athlete-002",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-03-06T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Excellent progress - near 10% improvement across the board",
+    "metrics": {
+      "speed": { "sprint100m": 11.2, "flyingStart30m": 3.35 },
+      "endurance": { "vo2Max": 51.0, "beepTestLevel": 11.0, "cooperTest": 2800 },
+      "strength": { "benchPress1RM": 82, "squat1RM": 120, "deadlift1RM": 142, "gripStrength": 52 },
+      "agility": { "tTest": 9.3, "illinoisTest": 15.4, "proAgility": 4.38 },
+      "flexibility": { "sitAndReach": 31, "shoulderFlexion": 163, "hipFlexion": 118 },
+      "bodyComposition": { "bodyFatPercentage": 12.5, "muscleMass": 36.0, "bmi": 22.3 }
+    }
+  },
+
+  {
+    "id": "seed-session-003-jan",
+    "sessionId": "seed-session-003-jan",
+    "athleteId": "seed-athlete-003",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-01-15T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Baseline assessment - Ananya solid fundamentals, good flexibility",
+    "metrics": {
+      "speed": { "sprint100m": 13.5, "flyingStart30m": 4.05 },
+      "endurance": { "vo2Max": 40.0, "beepTestLevel": 7.5, "cooperTest": 2280 },
+      "strength": { "benchPress1RM": 38, "squat1RM": 55, "deadlift1RM": 65, "gripStrength": 28 },
+      "agility": { "tTest": 11.8, "illinoisTest": 18.5, "proAgility": 5.3 },
+      "flexibility": { "sitAndReach": 38, "shoulderFlexion": 175, "hipFlexion": 130 },
+      "bodyComposition": { "bodyFatPercentage": 20.0, "muscleMass": 22.0, "bmi": 20.3 }
+    }
+  },
+  {
+    "id": "seed-session-003-feb",
+    "sessionId": "seed-session-003-feb",
+    "athleteId": "seed-athlete-003",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-02-15T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Slight regression - Ananya recovering from mild ankle sprain",
+    "metrics": {
+      "speed": { "sprint100m": 14.0, "flyingStart30m": 4.2 },
+      "endurance": { "vo2Max": 38.5, "beepTestLevel": 7.0, "cooperTest": 2200 },
+      "strength": { "benchPress1RM": 36, "squat1RM": 52, "deadlift1RM": 62, "gripStrength": 27 },
+      "agility": { "tTest": 12.3, "illinoisTest": 19.2, "proAgility": 5.5 },
+      "flexibility": { "sitAndReach": 36, "shoulderFlexion": 170, "hipFlexion": 125 },
+      "bodyComposition": { "bodyFatPercentage": 20.8, "muscleMass": 21.5, "bmi": 20.5 }
+    }
+  },
+  {
+    "id": "seed-session-003-mar",
+    "sessionId": "seed-session-003-mar",
+    "athleteId": "seed-athlete-003",
+    "teamId": "seed-team-alpha",
+    "sessionDate": "2026-03-05T09:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-001",
+    "notes": "Recovery to baseline - Ananya back to pre-injury levels",
+    "metrics": {
+      "speed": { "sprint100m": 13.5, "flyingStart30m": 4.02 },
+      "endurance": { "vo2Max": 40.0, "beepTestLevel": 7.5, "cooperTest": 2290 },
+      "strength": { "benchPress1RM": 38, "squat1RM": 56, "deadlift1RM": 66, "gripStrength": 28 },
+      "agility": { "tTest": 11.7, "illinoisTest": 18.4, "proAgility": 5.25 },
+      "flexibility": { "sitAndReach": 38, "shoulderFlexion": 175, "hipFlexion": 130 },
+      "bodyComposition": { "bodyFatPercentage": 19.8, "muscleMass": 22.2, "bmi": 20.3 }
+    }
+  },
+
+  {
+    "id": "seed-session-004-jan",
+    "sessionId": "seed-session-004-jan",
+    "athleteId": "seed-athlete-004",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-01-08T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Baseline assessment - Rohan strong swimmer, good endurance base",
+    "metrics": {
+      "speed": { "sprint100m": 12.4, "flyingStart30m": 3.78 },
+      "endurance": { "vo2Max": 50.0, "beepTestLevel": 11.0, "cooperTest": 2750 },
+      "strength": { "benchPress1RM": 65, "squat1RM": 95, "deadlift1RM": 110, "gripStrength": 42 },
+      "agility": { "tTest": 10.5, "illinoisTest": 17.0, "proAgility": 4.85 },
+      "flexibility": { "sitAndReach": 32, "shoulderFlexion": 170, "hipFlexion": 125 },
+      "bodyComposition": { "bodyFatPercentage": 13.5, "muscleMass": 33.0, "bmi": 22.9 }
+    }
+  },
+  {
+    "id": "seed-session-004-feb",
+    "sessionId": "seed-session-004-feb",
+    "athleteId": "seed-athlete-004",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-02-08T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Mid-cycle - Rohan making solid 5% gains",
+    "metrics": {
+      "speed": { "sprint100m": 12.1, "flyingStart30m": 3.67 },
+      "endurance": { "vo2Max": 51.5, "beepTestLevel": 11.5, "cooperTest": 2830 },
+      "strength": { "benchPress1RM": 68, "squat1RM": 100, "deadlift1RM": 116, "gripStrength": 44 },
+      "agility": { "tTest": 10.2, "illinoisTest": 16.5, "proAgility": 4.7 },
+      "flexibility": { "sitAndReach": 33.5, "shoulderFlexion": 172, "hipFlexion": 127 },
+      "bodyComposition": { "bodyFatPercentage": 12.8, "muscleMass": 33.8, "bmi": 22.7 }
+    }
+  },
+  {
+    "id": "seed-session-004-mar",
+    "sessionId": "seed-session-004-mar",
+    "athleteId": "seed-athlete-004",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-03-07T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Excellent progress - near 10% improvement, competition-ready",
+    "metrics": {
+      "speed": { "sprint100m": 11.8, "flyingStart30m": 3.55 },
+      "endurance": { "vo2Max": 53.0, "beepTestLevel": 12.0, "cooperTest": 2920 },
+      "strength": { "benchPress1RM": 72, "squat1RM": 105, "deadlift1RM": 122, "gripStrength": 46 },
+      "agility": { "tTest": 9.9, "illinoisTest": 16.0, "proAgility": 4.55 },
+      "flexibility": { "sitAndReach": 35, "shoulderFlexion": 175, "hipFlexion": 130 },
+      "bodyComposition": { "bodyFatPercentage": 12.0, "muscleMass": 34.5, "bmi": 22.5 }
+    }
+  },
+
+  {
+    "id": "seed-session-005-jan",
+    "sessionId": "seed-session-005-jan",
+    "athleteId": "seed-athlete-005",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-01-09T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Baseline assessment - Kavitha excellent endurance foundation",
+    "metrics": {
+      "speed": { "sprint100m": 13.0, "flyingStart30m": 3.9 },
+      "endurance": { "vo2Max": 45.0, "beepTestLevel": 9.5, "cooperTest": 2520 },
+      "strength": { "benchPress1RM": 42, "squat1RM": 65, "deadlift1RM": 75, "gripStrength": 30 },
+      "agility": { "tTest": 11.0, "illinoisTest": 17.5, "proAgility": 5.0 },
+      "flexibility": { "sitAndReach": 36, "shoulderFlexion": 172, "hipFlexion": 128 },
+      "bodyComposition": { "bodyFatPercentage": 19.0, "muscleMass": 25.5, "bmi": 21.5 }
+    }
+  },
+  {
+    "id": "seed-session-005-feb",
+    "sessionId": "seed-session-005-feb",
+    "athleteId": "seed-athlete-005",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-02-09T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Mid-cycle - Kavitha progressing consistently, endurance up 5%",
+    "metrics": {
+      "speed": { "sprint100m": 12.7, "flyingStart30m": 3.78 },
+      "endurance": { "vo2Max": 46.5, "beepTestLevel": 10.0, "cooperTest": 2600 },
+      "strength": { "benchPress1RM": 44, "squat1RM": 68, "deadlift1RM": 79, "gripStrength": 32 },
+      "agility": { "tTest": 10.7, "illinoisTest": 17.0, "proAgility": 4.85 },
+      "flexibility": { "sitAndReach": 37, "shoulderFlexion": 174, "hipFlexion": 130 },
+      "bodyComposition": { "bodyFatPercentage": 18.2, "muscleMass": 26.2, "bmi": 21.3 }
+    }
+  },
+  {
+    "id": "seed-session-005-mar",
+    "sessionId": "seed-session-005-mar",
+    "athleteId": "seed-athlete-005",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-03-06T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Strong gains - Kavitha hitting 10% improvement targets",
+    "metrics": {
+      "speed": { "sprint100m": 12.35, "flyingStart30m": 3.65 },
+      "endurance": { "vo2Max": 48.0, "beepTestLevel": 10.5, "cooperTest": 2700 },
+      "strength": { "benchPress1RM": 47, "squat1RM": 72, "deadlift1RM": 84, "gripStrength": 34 },
+      "agility": { "tTest": 10.35, "illinoisTest": 16.5, "proAgility": 4.7 },
+      "flexibility": { "sitAndReach": 39, "shoulderFlexion": 178, "hipFlexion": 133 },
+      "bodyComposition": { "bodyFatPercentage": 17.2, "muscleMass": 27.0, "bmi": 21.0 }
+    }
+  },
+
+  {
+    "id": "seed-session-006-jan",
+    "sessionId": "seed-session-006-jan",
+    "athleteId": "seed-athlete-006",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-01-11T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Baseline assessment - Arjun good all-round, strong swimmer",
+    "metrics": {
+      "speed": { "sprint100m": 12.0, "flyingStart30m": 3.65 },
+      "endurance": { "vo2Max": 52.0, "beepTestLevel": 11.5, "cooperTest": 2800 },
+      "strength": { "benchPress1RM": 70, "squat1RM": 100, "deadlift1RM": 120, "gripStrength": 45 },
+      "agility": { "tTest": 10.0, "illinoisTest": 16.5, "proAgility": 4.7 },
+      "flexibility": { "sitAndReach": 30, "shoulderFlexion": 165, "hipFlexion": 118 },
+      "bodyComposition": { "bodyFatPercentage": 13.0, "muscleMass": 34.0, "bmi": 22.8 }
+    }
+  },
+  {
+    "id": "seed-session-006-feb",
+    "sessionId": "seed-session-006-feb",
+    "athleteId": "seed-athlete-006",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-02-11T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Slight regression - Arjun overtraining, needs recovery week",
+    "metrics": {
+      "speed": { "sprint100m": 12.4, "flyingStart30m": 3.78 },
+      "endurance": { "vo2Max": 50.5, "beepTestLevel": 11.0, "cooperTest": 2720 },
+      "strength": { "benchPress1RM": 67, "squat1RM": 96, "deadlift1RM": 115, "gripStrength": 43 },
+      "agility": { "tTest": 10.4, "illinoisTest": 17.0, "proAgility": 4.85 },
+      "flexibility": { "sitAndReach": 28, "shoulderFlexion": 162, "hipFlexion": 115 },
+      "bodyComposition": { "bodyFatPercentage": 13.8, "muscleMass": 33.5, "bmi": 23.0 }
+    }
+  },
+  {
+    "id": "seed-session-006-mar",
+    "sessionId": "seed-session-006-mar",
+    "athleteId": "seed-athlete-006",
+    "teamId": "seed-team-beta",
+    "sessionDate": "2026-03-08T10:00:00Z",
+    "sessionType": "general",
+    "conductedBy": "seed-coach-002",
+    "notes": "Recovery to baseline - Arjun back on track after rest week",
+    "metrics": {
+      "speed": { "sprint100m": 12.0, "flyingStart30m": 3.64 },
+      "endurance": { "vo2Max": 52.0, "beepTestLevel": 11.5, "cooperTest": 2810 },
+      "strength": { "benchPress1RM": 70, "squat1RM": 101, "deadlift1RM": 121, "gripStrength": 45 },
+      "agility": { "tTest": 10.0, "illinoisTest": 16.4, "proAgility": 4.68 },
+      "flexibility": { "sitAndReach": 30, "shoulderFlexion": 166, "hipFlexion": 118 },
+      "bodyComposition": { "bodyFatPercentage": 12.8, "muscleMass": 34.2, "bmi": 22.8 }
+    }
+  }
+]

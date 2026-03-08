@@ -1,0 +1,131 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ─── Helper functions ───────────────────────────────────────────
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function userExists() {
+      return exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function getUserRole() {
+      return getUserData().role;
+    }
+
+    function getUserTeamIds() {
+      return getUserData().teamIds;
+    }
+
+    function isInTeam(teamId) {
+      return teamId in getUserTeamIds();
+    }
+
+    function isAdmin() {
+      return userExists() && getUserRole() == 'admin';
+    }
+
+    function isCoach() {
+      return userExists() && getUserRole() == 'coach';
+    }
+
+    function isMedicalStaff() {
+      return userExists() && getUserRole() == 'medical_staff';
+    }
+
+    function isAthlete() {
+      return userExists() && getUserRole() == 'athlete';
+    }
+
+    // ─── /users/{uid} ───────────────────────────────────────────────
+
+    match /users/{uid} {
+      // Users can read their own doc; admins can read any
+      allow read: if isAuthenticated() && (request.auth.uid == uid || isAdmin());
+      // Users can create their own doc (self-registration); admins can create any
+      allow create: if isAuthenticated() && (request.auth.uid == uid || isAdmin());
+      // Users can update own doc (except role); admins can update any
+      allow update: if isAuthenticated() && (
+        (request.auth.uid == uid && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['role']))
+        || isAdmin()
+      );
+      allow delete: if isAuthenticated() && isAdmin();
+    }
+
+    // ─── /teams/{teamId} ───────────────────────────────────────────
+
+    match /teams/{teamId} {
+      // Any authenticated user can read teams (for dashboard/dropdowns)
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && isAdmin();
+    }
+
+    // ─── /athletes/{athleteId} ──────────────────────────────────────
+
+    match /athletes/{athleteId} {
+      allow read: if isAuthenticated() && (
+        isAdmin()
+        || isCoach()
+        || isMedicalStaff()
+        || (isAthlete() && resource.data.userId == request.auth.uid)
+      );
+      allow write: if isAuthenticated() && (
+        isAdmin()
+        || isCoach()
+      );
+    }
+
+    // ─── /testSessions/{sessionId} ──────────────────────────────────
+
+    match /testSessions/{sessionId} {
+      allow read: if isAuthenticated() && (
+        isAdmin()
+        || isCoach()
+        || isMedicalStaff()
+        || (isAthlete() && userExists() && resource.data.athleteId == getUserData().athleteId)
+      );
+      allow create: if isAuthenticated() && (
+        isAdmin()
+        || isCoach()
+      );
+      allow update: if isAuthenticated() && (
+        isAdmin()
+        || resource.data.conductedBy == request.auth.uid
+      );
+    }
+
+    // ─── /medicalReports/{reportId} ─────────────────────────────────
+
+    match /medicalReports/{reportId} {
+      allow read: if isAuthenticated() && (
+        isAdmin()
+        || isCoach()
+        || isMedicalStaff()
+        || (isAthlete() && userExists() && resource.data.athleteId == getUserData().athleteId)
+      );
+      allow create: if isAuthenticated() && (
+        isAdmin()
+        || isMedicalStaff()
+      );
+      allow update: if isAuthenticated() && (
+        isAdmin()
+        || resource.data.uploadedBy == request.auth.uid
+      );
+    }
+
+    // ─── /metricDefinitions/{metricId} ──────────────────────────────
+
+    match /metricDefinitions/{metricId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && isAdmin();
+    }
+  }
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "seed-admin-001",
+    "email": "raj.sharma@athletetracker.in",
+    "displayName": "Raj Sharma",
+    "role": "admin",
+    "teamIds": ["seed-team-alpha", "seed-team-beta"],
+    "createdAt": "2025-11-01T06:00:00Z"
+  },
+  {
+    "id": "seed-coach-001",
+    "email": "anil.kumar@athletetracker.in",
+    "displayName": "Anil Kumar",
+    "role": "coach",
+    "teamIds": ["seed-team-alpha"],
+    "createdAt": "2025-11-05T06:00:00Z"
+  },
+  {
+    "id": "seed-coach-002",
+    "email": "meera.reddy@athletetracker.in",
+    "displayName": "Meera Reddy",
+    "role": "coach",
+    "teamIds": ["seed-team-beta"],
+    "createdAt": "2025-11-05T06:00:00Z"
+  },
+  {
+    "id": "seed-medical-001",
+    "email": "sunita.patel@athletetracker.in",
+    "displayName": "Dr. Sunita Patel",
+    "role": "medical_staff",
+    "teamIds": ["seed-team-alpha"],
+    "createdAt": "2025-11-10T06:00:00Z"
+  },
+  {
+    "id": "seed-medical-002",
+    "email": "arjun.das@athletetracker.in",
+    "displayName": "Dr. Arjun Das",
+    "role": "medical_staff",
+    "teamIds": ["seed-team-beta"],
+    "createdAt": "2025-11-10T06:00:00Z"
+  },
+  {
+    "id": "seed-athlete-001",
+    "email": "priya.nair@athletetracker.in",
+    "displayName": "Priya Nair",
+    "role": "athlete",
+    "teamIds": ["seed-team-alpha"],
+    "athleteId": "seed-athlete-001",
+    "createdAt": "2025-12-01T06:00:00Z"
+  },
+  {
+    "id": "seed-athlete-002",
+    "email": "vikram.singh@athletetracker.in",
+    "displayName": "Vikram Singh",
+    "role": "athlete",
+    "teamIds": ["seed-team-alpha"],
+    "athleteId": "seed-athlete-002",
+    "createdAt": "2025-12-01T06:00:00Z"
+  },
+  {
+    "id": "seed-athlete-003",
+    "email": "ananya.sharma@athletetracker.in",
+    "displayName": "Ananya Sharma",
+    "role": "athlete",
+    "teamIds": ["seed-team-alpha"],
+    "athleteId": "seed-athlete-003",
+    "createdAt": "2025-12-01T06:00:00Z"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "seed-medical-report-001",
+    "reportId": "seed-medical-report-001",
+    "athleteId": "seed-athlete-001",
+    "teamId": "seed-team-alpha",
+    "reportDate": "2026-01-05T08:00:00Z",
+    "reportType": "blood_test",
+    "title": "Pre-season Blood Panel - Priya Nair",
+    "uploadedBy": "seed-medical-001",
+    "results": {
+      "hemoglobin": 12.8,
+      "hematocrit": 38.5,
+      "iron": 65,
+      "ferritin": 30,
+      "vitaminD": 42,
+      "vitaminB12": 450
+    },
+    "pdfAttachment": "medical-reports/seed-team-alpha/seed-athlete-001/seed-medical-report-001/priya_nair_blood_panel_jan2026.pdf",
+    "notes": "All markers within normal range. Iron slightly on the lower end, recommend dietary adjustment.",
+    "createdAt": "2026-01-06T10:00:00Z"
+  },
+  {
+    "id": "seed-medical-report-002",
+    "reportId": "seed-medical-report-002",
+    "athleteId": "seed-athlete-002",
+    "teamId": "seed-team-alpha",
+    "reportDate": "2026-01-07T08:00:00Z",
+    "reportType": "physical_exam",
+    "title": "Annual Physical - Vikram Singh",
+    "uploadedBy": "seed-medical-001",
+    "results": {},
+    "pdfAttachment": "medical-reports/seed-team-alpha/seed-athlete-002/seed-medical-report-002/vikram_singh_physical_jan2026.pdf",
+    "notes": "Excellent overall health. No concerns. Cleared for full training load.",
+    "createdAt": "2026-01-08T11:00:00Z"
+  },
+  {
+    "id": "seed-medical-report-003",
+    "reportId": "seed-medical-report-003",
+    "athleteId": "seed-athlete-003",
+    "teamId": "seed-team-alpha",
+    "reportDate": "2026-02-10T09:00:00Z",
+    "reportType": "other",
+    "title": "Ankle Sprain Assessment - Ananya Sharma",
+    "uploadedBy": "seed-medical-001",
+    "results": {},
+    "pdfAttachment": "medical-reports/seed-team-alpha/seed-athlete-003/seed-medical-report-003/ananya_sharma_ankle_feb2026.pdf",
+    "notes": "Grade 1 lateral ankle sprain. Mild swelling, no ligament tear on imaging. 2-week modified training recommended.",
+    "createdAt": "2026-02-10T14:00:00Z"
+  },
+  {
+    "id": "seed-medical-report-004",
+    "reportId": "seed-medical-report-004",
+    "athleteId": "seed-athlete-004",
+    "teamId": "seed-team-beta",
+    "reportDate": "2026-01-04T08:00:00Z",
+    "reportType": "blood_test",
+    "title": "Pre-season Blood Panel - Rohan Mehta",
+    "uploadedBy": "seed-medical-002",
+    "results": {
+      "hemoglobin": 15.2,
+      "hematocrit": 44,
+      "iron": 95,
+      "ferritin": 85,
+      "vitaminD": 28,
+      "vitaminB12": 520
+    },
+    "pdfAttachment": "medical-reports/seed-team-beta/seed-athlete-004/seed-medical-report-004/rohan_mehta_blood_panel_jan2026.pdf",
+    "notes": "Good overall markers. Vitamin D slightly low, supplementation advised.",
+    "createdAt": "2026-01-05T09:00:00Z"
+  },
+  {
+    "id": "seed-medical-report-005",
+    "reportId": "seed-medical-report-005",
+    "athleteId": "seed-athlete-005",
+    "teamId": "seed-team-beta",
+    "reportDate": "2026-01-06T08:00:00Z",
+    "reportType": "imaging",
+    "title": "Shoulder MRI - Kavitha Iyer",
+    "uploadedBy": "seed-medical-002",
+    "results": {},
+    "pdfAttachment": "medical-reports/seed-team-beta/seed-athlete-005/seed-medical-report-005/kavitha_iyer_shoulder_mri_jan2026.pdf",
+    "notes": "Precautionary shoulder MRI. No rotator cuff pathology. Mild supraspinatus tendinosis. Continue preventive exercises.",
+    "createdAt": "2026-01-07T12:00:00Z"
+  },
+  {
+    "id": "seed-medical-report-006",
+    "reportId": "seed-medical-report-006",
+    "athleteId": "seed-athlete-006",
+    "teamId": "seed-team-beta",
+    "reportDate": "2026-02-05T08:00:00Z",
+    "reportType": "physical_exam",
+    "title": "Overtraining Evaluation - Arjun Rao",
+    "uploadedBy": "seed-medical-002",
+    "results": {
+      "cortisol": 28,
+      "testosterone": 15
+    },
+    "pdfAttachment": "medical-reports/seed-team-beta/seed-athlete-006/seed-medical-report-006/arjun_rao_overtraining_feb2026.pdf",
+    "notes": "Signs of overtraining syndrome: elevated resting HR, decreased HRV, cortisol elevated. Recommended 1-week active recovery.",
+    "createdAt": "2026-02-06T10:00:00Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "seed-team-alpha",
+    "name": "Alpha Sprint Squad",
+    "sport": "athletics",
+    "coachIds": ["seed-coach-001"],
+    "athleteIds": ["seed-athlete-001", "seed-athlete-002", "seed-athlete-003"],
+    "createdAt": "2025-11-01T06:00:00Z"
+  },
+  {
+    "id": "seed-team-beta",
+    "name": "Beta Endurance Team",
+    "sport": "swimming",
+    "coachIds": ["seed-coach-002"],
+    "athleteIds": ["seed-athlete-004", "seed-athlete-005", "seed-athlete-006"],
+    "createdAt": "2025-11-01T06:00:00Z"
+  }
+]

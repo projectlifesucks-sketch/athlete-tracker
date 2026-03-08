@@ -1,0 +1,50 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    function getUserData() {
+      return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function getUserRole() {
+      return getUserData().role;
+    }
+
+    function getUserTeamIds() {
+      return getUserData().teamIds;
+    }
+
+    function isInTeam(teamId) {
+      return teamId in getUserTeamIds();
+    }
+
+    function isAdmin() {
+      return getUserRole() == 'admin';
+    }
+
+    function isMedicalStaff() {
+      return getUserRole() == 'medical';
+    }
+
+    function isCoach() {
+      return getUserRole() == 'coach';
+    }
+
+    function isAthlete() {
+      return getUserRole() == 'athlete';
+    }
+
+    match /medical-reports/{teamId}/{athleteId}/{reportId}/{fileName} {
+      allow read: if request.auth != null && (
+        isAdmin()
+        || ((isCoach() || isMedicalStaff()) && isInTeam(teamId))
+        || (isAthlete() && firestore.get(/databases/(default)/documents/athletes/$(athleteId)).data.userId == request.auth.uid)
+      );
+      allow write: if request.auth != null
+        && (isAdmin() || (isMedicalStaff() && isInTeam(teamId)))
+        && request.resource.size < 25 * 1024 * 1024
+        && request.resource.contentType == 'application/pdf';
+    }
+  }
+}

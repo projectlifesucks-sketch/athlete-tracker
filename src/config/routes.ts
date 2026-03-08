@@ -1,0 +1,18 @@
+export const ROUTES = {
+  LOGIN: "/login",
+  UNAUTHORIZED: "/unauthorized",
+  DASHBOARD: "/",
+  TEAMS: "/teams",
+  TEAM_DETAIL: "/teams/:teamId",
+  ATHLETES: "/athletes",
+  ATHLETE_DETAIL: "/athletes/:athleteId",
+  SESSIONS: "/sessions",
+  SESSION_NEW: "/sessions/new",
+  SESSION_DETAIL: "/sessions/:sessionId",
+  MEDICAL: "/medical",
+  MEDICAL_NEW: "/medical/new",
+  MEDICAL_DETAIL: "/medical/:reportId",
+  USERS: "/users",
+  USER_DETAIL: "/users/:userId",
+  MEDICAL_HEALTH: "/medical/health",
+} as const;
